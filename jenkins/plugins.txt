@@ -1,0 +1,33 @@
+# Jenkins Plugins — required for the pipeline
+# Format: pluginId:version (or just pluginId for latest)
+
+# Pipeline
+workflow-aggregator:latest
+pipeline-stage-view:latest
+pipeline-graph-view:latest
+
+# Git
+git:latest
+github:latest
+github-branch-source:latest
+
+# Docker
+docker-workflow:latest
+docker-plugin:latest
+
+# Node.js
+nodejs:latest
+
+# Warnings / Static Analysis
+warnings-ng:latest
+
+# Utility
+timestamper:latest
+ws-cleanup:latest
+build-timeout:latest
+credentials-binding:latest
+ssh-agent:latest
+
+# UI
+blueocean:latest
+dark-theme:latest
