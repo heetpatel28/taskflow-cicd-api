@@ -1,0 +1,18 @@
+# render.yaml — Render.com deployment config
+# Docs: https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: taskflow-api
+    runtime: node
+    region: oregon
+    plan: free
+    branch: main
+    buildCommand: npm install --omit=dev
+    startCommand: node src/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
